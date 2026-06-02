@@ -1,0 +1,5 @@
+pytest>=7.0
+pyserial>=3.5
+sounddevice>=0.4
+numpy>=1.21
+bleak>=0.20

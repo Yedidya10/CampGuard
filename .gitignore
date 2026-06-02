@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+*.egg
+
+# Database
+*.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Audio model (large binary — download separately)
+hub/audio/yamnet.tflite
+
+# Sound assets (recorded locally)
+hub/audio/sounds/**/*.wav
+
+# Build artifacts
+*.o
+*.bin
+.pio/
